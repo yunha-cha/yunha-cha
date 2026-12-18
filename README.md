@@ -13,12 +13,12 @@
 
 ```typescript
 const developer = {
-    name: "Yunha Cha",
-    location: "Seoul, South Korea",
-    role: ["Backend", "Frontend"],
-    learning: ["Full-Stack Development", "Database Architecture & Management", "Responsive & Adaptive Web"],
-    interests: ["AI", "Open Source", "Problem Solving", "DevOps"],   
-    motto: "Better Code, Better Me"
+   name: "Yunha Cha",
+   location: "Seoul, South Korea",
+   role: ["Backend", "Frontend"],
+   learning: ["Full-Stack Development", "Database Architecture & Management", "Responsive & Adaptive Web"],
+   interests: ["AI", "Open Source", "Problem Solving", "DevOps"],
+   motto: "Better Code, Better Me"
 };
 ```
 
@@ -52,11 +52,10 @@ const developer = {
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+<!--
 ---
 
-
 ## 🏆 **[ ACHIEVEMENTS.LOG ]**
-
 
 | 🎯 **활동** | 📅 **기간/날짜** | 📝 **설명** |
 |:---:|:---:|:---:|
@@ -64,8 +63,7 @@ const developer = {
 | 🏅 **SW전문인재양성 성과공유 컴퍼런스 대회** | 2025.09 | 우수상 수상 |
 
 ---
-
-
+-->
 
 <!-- <div align="center">
 ## 📊 **[ SYSTEM.STATS ]**
@@ -75,26 +73,26 @@ const developer = {
 
 </div> -->
 
+<!--
 ## 🎮 **[ CURRENT.MISSIONS ]**
 
 ```python
 class Developer:
-    def __init__(self):
-        self.name = "Yunha Cha"
-        self.role = "Web Developer"
-    
-    def current_projects(self):
-        return [
-            "🔥 travel-shoot: ai를 활용한 사용자 맞춤 숙소 예약 플랫폼",
-            "🚀 jupging: 실시간 경로 및 위치 기반 친환경 플로깅 앱",
-            "💡 witty-wave: IT 회사를 위한 프로젝트 관리, 메신저, 전자결재, 사내 게시판을 포함한 그룹웨어"
-        ]
-    
-    def learning_now(self):
-        return ["Spring", "AI", "Database Architecture", "Responsive Design"]
+   def __init__(self):
+       self.name = "Yunha Cha"
+       self.role = "Web Developer"
 
+   def current_projects(self):
+       return [
+           "🔥 travel-shoot: ai를 활용한 사용자 맞춤 숙소 예약 플랫폼",
+           "🚀 jupging: 실시간 경로 및 위치 기반 친환경 플로깅 앱",
+           "💡 witty-wave: IT 회사를 위한 프로젝트 관리, 메신저, 전자결재, 사내 게시판을 포함한 그룹웨어"
+       ]
+
+   def learning_now(self):
+       return ["Spring", "AI", "Database Architecture", "Responsive Design"]
 ```
-
+-->
 
 <!-- <div align="center">
 ## 🌌 **[ NETWORK.CONNECT ]**
@@ -104,7 +102,6 @@ class Developer:
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yunha-cha)
 
 </div> -->
-
 
 <!-- <details open>
 <summary><b>💻 Core Languages</b></summary>
@@ -164,36 +161,35 @@ class Developer:
 
 ```python
 class CurrentMissions:
-    def __init__(self):
-        self.projects = {
-            "🔥 Project 1": {
-                "description": "프로젝트 설명",
-                "tech_stack": ["React", "Node.js", "MongoDB"],
-                "status": "In Progress"
-            },
-            "🚀 Project 2": {
-                "description": "프로젝트 설명",
-                "tech_stack": ["Python", "Django", "PostgreSQL"],
-                "status": "Planning"
-            },
-            "💡 Project 3": {
-                "description": "프로젝트 설명",
-                "tech_stack": ["TypeScript", "Next.js", "AWS"],
-                "status": "Deployed"
-            }
-        }
-    
-    def get_learning_path(self):
-        return [
-            "🧠 Advanced AI/ML Techniques",
-            "☁️ Cloud Architecture & Design",
-            "🔐 Security Best Practices"
-        ]
+   def __init__(self):
+       self.projects = {
+           "🔥 Project 1": {
+               "description": "프로젝트 설명",
+               "tech_stack": ["React", "Node.js", "MongoDB"],
+               "status": "In Progress"
+           },
+           "🚀 Project 2": {
+               "description": "프로젝트 설명",
+               "tech_stack": ["Python", "Django", "PostgreSQL"],
+               "status": "Planning"
+           },
+           "💡 Project 3": {
+               "description": "프로젝트 설명",
+               "tech_stack": ["TypeScript", "Next.js", "AWS"],
+               "status": "Deployed"
+           }
+       }
+
+   def get_learning_path(self):
+       return [
+           "🧠 Advanced AI/ML Techniques",
+           "☁️ Cloud Architecture & Design",
+           "🔐 Security Best Practices"
+       ]
 ```
 
 <br/>
 </div> -->
-
 
 <!-- <div align="center">
 ## 💭 Dev Quote
@@ -213,7 +209,6 @@ class CurrentMissions:
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/farms/{yunha-cha}"/>
 </a>
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16,18,20&height=120&section=footer&text=Thanks%20for%20Visiting&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=70" width="100%"/>
 
